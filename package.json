@@ -45,7 +45,7 @@
     "luxon": "^3.7.2",
     "markdown-it": "^15.0.3",
     "markdown-it-attrs": "^5.0.1",
-    "mongodb": "^7.7.0",
+    "mongodb": "^7.9.0",
     "mongodb-level": "^0.0.4",
     "slugify": "^1.6.9",
     "tinacms": "^3.14.1",
