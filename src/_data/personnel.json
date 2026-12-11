@@ -1,10 +1,10 @@
 {
-  "count": 57,
+  "count": 65,
   "counts": {
     "fullTimeFirefighters": 11,
     "partTimeFirefighters": 7,
     "administrativeStaff": 2,
-    "volunteerFirefighters": 26,
+    "volunteerFirefighters": 34,
     "volunteerSupport": 10
   },
   "personnel": [
@@ -340,6 +340,18 @@
       "photo": "/assets/media/personnel_imgs/alexa_rust.jpg"
     },
     {
+      "first_name": "Anour",
+      "last_name": "Esa",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
       "first_name": "Asta",
       "last_name": "Roseway",
       "rank": null,
@@ -426,6 +438,18 @@
       "photo": "/assets/media/personnel_imgs/david_howitt.jpg"
     },
     {
+      "first_name": "David",
+      "last_name": "Barnes",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
       "first_name": "Dominic",
       "last_name": "Tarantelli",
       "rank": null,
@@ -503,6 +527,30 @@
       "photo": "/assets/media/personnel_imgs/hella_cascorbi.jpg"
     },
     {
+      "first_name": "Jace",
+      "last_name": "Rodriguez",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
+      "first_name": "Jennifer",
+      "last_name": "Hill",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
       "first_name": "Jenny",
       "last_name": "Shrum",
       "rank": null,
@@ -547,6 +595,18 @@
       "staff_type": "Volunteer",
       "roles": [
         "Support"
+      ],
+      "photo": null
+    },
+    {
+      "first_name": "Jude",
+      "last_name": "Prins-Ericksen",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
       ],
       "photo": null
     },
@@ -619,6 +679,18 @@
       "staff_type": "Volunteer",
       "roles": [
         "Apparatus Operator",
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
+      "first_name": "Owen",
+      "last_name": "Albert",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
         "Firefighter"
       ],
       "photo": null
@@ -719,6 +791,30 @@
         "Firefighter"
       ],
       "photo": "/assets/media/personnel_imgs/trevor_bolton.jpg"
+    },
+    {
+      "first_name": "Tyler",
+      "last_name": "Roberts",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
+    },
+    {
+      "first_name": "Tyson",
+      "last_name": "Diers",
+      "rank": null,
+      "title": null,
+      "employee_type": "volunteer",
+      "staff_type": "Volunteer",
+      "roles": [
+        "Firefighter"
+      ],
+      "photo": null
     }
   ]
 }
