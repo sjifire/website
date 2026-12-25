@@ -79,20 +79,6 @@
       "photo": "/assets/media/personnel_imgs/karl_kuetzing.jpg"
     },
     {
-      "first_name": "Kyle",
-      "last_name": "Dodd",
-      "rank": "Captain",
-      "title": "Station Captain",
-      "employee_type": "staff",
-      "staff_type": "FT Line Staff",
-      "roles": [
-        "Apparatus Operator",
-        "Firefighter",
-        "Marine Crew"
-      ],
-      "photo": "/assets/media/personnel_imgs/kyle_dodd.jpg"
-    },
-    {
       "first_name": "Tad",
       "last_name": "Lean",
       "rank": "Captain",
@@ -181,6 +167,20 @@
         "Firefighter"
       ],
       "photo": null
+    },
+    {
+      "first_name": "Kyle",
+      "last_name": "Dodd",
+      "rank": null,
+      "title": "Station Captain",
+      "employee_type": "staff",
+      "staff_type": "Day Staff",
+      "roles": [
+        "Apparatus Operator",
+        "Firefighter",
+        "Marine Crew"
+      ],
+      "photo": "/assets/media/personnel_imgs/kyle_dodd.jpg"
     },
     {
       "first_name": "Brad",
