@@ -90,6 +90,17 @@ function normalizeFilename(firstName, lastName) {
 }
 
 /**
+ * Rank implied by a job title ending in a rank, e.g. "Station Captain" -> "Captain".
+ * Used only when extensionAttribute1 is empty. Longest match wins ("Battalion Chief", not "Chief").
+ */
+function rankFromTitle(jobTitle) {
+  const title = (jobTitle || "").trim().toLowerCase();
+  return [...RANKS]
+    .sort((a, b) => b.length - a.length)
+    .find(r => title === r.toLowerCase() || title.endsWith(` ${r.toLowerCase()}`)) || null;
+}
+
+/**
  * Fetch user IDs of the Staff group members
  */
 async function fetchStaffGroupMembers(client) {
@@ -555,7 +566,7 @@ async function main() {
     personnel.push({
       first_name: user.givenName,
       last_name: user.surname,
-      rank: extAttrs.extensionAttribute1 || null,
+      rank: extAttrs.extensionAttribute1 || rankFromTitle(user.jobTitle),
       title: user.jobTitle || null,
       employee_type: employeeType,
       staff_type: user.employeeType,
