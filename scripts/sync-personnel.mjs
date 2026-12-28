@@ -6,7 +6,7 @@
  *   - Staff group membership: Determines staff vs volunteer
  *   - employeeType: Must be set to be included (used for staff_type detail)
  *   - jobTitle: Display title
- *   - extensionAttribute1: Rank (Chief, Captain, Lieutenant, etc.)
+ *   - extensionAttribute1: Rank (Chief, Captain, Lieutenant, etc.); if empty, taken from a jobTitle ending in a rank
  *   - extensionAttribute2: Apparatus Operator certification expiration date
  *   - extensionAttribute3: Comma-separated roles/certifications
  *
@@ -49,6 +49,8 @@ const STAFF_GROUP_ID = process.env.STAFF_GROUP_ID;
 // Ranks in sort order (Chief first)
 const RANKS = [
   "Chief",
+  "Deputy Fire Chief",
+  "Deputy Chief",
   "Assistant Chief",
   "Division Chief",
   "Battalion Chief",
