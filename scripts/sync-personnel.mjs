@@ -6,7 +6,7 @@
  *   - Staff group membership: Determines staff vs volunteer
  *   - employeeType: Must be set to be included (used for staff_type detail)
  *   - jobTitle: Display title
- *   - extensionAttribute1: Rank (Chief, Captain, Lieutenant, etc.)
+ *   - extensionAttribute1: Rank (Chief, Captain, Lieutenant, etc.); if empty, taken from a jobTitle ending in a rank
  *   - extensionAttribute2: Apparatus Operator certification expiration date
  *   - extensionAttribute3: Comma-separated roles/certifications
  *
@@ -49,6 +49,8 @@ const STAFF_GROUP_ID = process.env.STAFF_GROUP_ID;
 // Ranks in sort order (Chief first)
 const RANKS = [
   "Chief",
+  "Deputy Fire Chief",
+  "Deputy Chief",
   "Assistant Chief",
   "Division Chief",
   "Battalion Chief",
@@ -87,6 +89,17 @@ function normalizeFilename(firstName, lastName) {
     .toLowerCase()
     .replace(/\s+/g, "_")
     .replace(/[^a-z0-9_]/g, "");
+}
+
+/**
+ * Rank implied by a job title ending in a rank, e.g. "Station Captain" -> "Captain".
+ * Used only when extensionAttribute1 is empty. Longest match wins ("Battalion Chief", not "Chief").
+ */
+function rankFromTitle(jobTitle) {
+  const title = (jobTitle || "").trim().toLowerCase();
+  return [...RANKS]
+    .sort((a, b) => b.length - a.length)
+    .find(r => title === r.toLowerCase() || title.endsWith(` ${r.toLowerCase()}`)) || null;
 }
 
 /**
@@ -555,7 +568,7 @@ async function main() {
     personnel.push({
       first_name: user.givenName,
       last_name: user.surname,
-      rank: extAttrs.extensionAttribute1 || null,
+      rank: extAttrs.extensionAttribute1 || rankFromTitle(user.jobTitle),
       title: user.jobTitle || null,
       employee_type: employeeType,
       staff_type: user.employeeType,
