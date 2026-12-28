@@ -1,11 +1,10 @@
 {
-  "number_news_stories": 4,
+  "number_news_stories": 5,
   "carousel": {
     "autoplay": true,
     "interval": 5,
     "show_thumbnails": true,
-    "randomize": true,
-    "image_count": 5
+    "randomize": true
   },
   "header_images": [
     "/assets/media/gallery/sjifr_personnel_and_apparatus_2025_spread_out.jpg",
